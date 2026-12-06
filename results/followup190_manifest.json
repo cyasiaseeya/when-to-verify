@@ -1,0 +1,13 @@
+{
+  "batch": "followup190",
+  "threshold": 0.97,
+  "cost": 0.1,
+  "reliability": 0.9,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "temperature": 0.2,
+  "runs": 3,
+  "dataset_sha256": "046d8fc8f9170b715fe904c4f48e1f868618aee4f191649081ad1be48f0b2676",
+  "script_sha256": "2ea11ba40edd43442f43cd48e9a7c1f92b2da53f0e89d9c010916c30cdd4d0fa",
+  "ollama_version": "0.40.16",
+  "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0"
+}

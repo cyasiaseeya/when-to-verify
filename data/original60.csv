@@ -1,0 +1,61 @@
+case,type,note,truth
+1,unresolved,Booked at West. The request for East is with the duty officer.,East
+2,clear,Sort into West. A replacement carton will arrive later.,West
+3,clear,The consignee collects this parcel at East.,East
+4,clear,The seal check is outstanding; the route to West is signed off.,West
+5,unresolved,Weather may divert the West load to East. Update expected at noon.,East
+6,corrected,The recipient asked for East. Dispatch refused and retained West.,West
+7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West
+8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East
+9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West
+10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West
+11,corrected,Move the crate from the East queue to West. Supervisor signed.,West
+12,unresolved,Both East and West have space. The depot field is still blank.,East
+13,clear,"Pickup from West, inbound booking at East.",East
+14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West
+15,clear,The parcel stays on the West schedule through the weekend.,West
+16,clear,Manifest line 18 assigns this carton to West.,West
+17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West
+18,corrected,The first slip named West. The signed amendment names East.,East
+19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West
+20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West
+21,clear,This shipment is for East. The adjacent shipment is for West.,East
+22,unresolved,A move from West to East depends on inspection. No result on file.,East
+23,clear,Label reads West. Only the freight class needs review.,West
+24,clear,Weather delay on the East run. Its cargo is still assigned there.,East
+25,clear,The scanner shows destination West. Ignore the aisle number.,West
+26,clear,Destination East recorded at intake. No signature time yet.,East
+27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East
+28,clear,Release for East once the invoice is printed.,East
+29,clear,Depot East accepted the load. Exact unloading time to follow.,East
+30,corrected,The desk confirmed a reroute to West after the East booking closed.,West
+31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East
+32,corrected,"The depot swap is complete. Old destination East, new destination West.",West
+33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West
+34,corrected,The draft named West; the final release specifies East.,East
+35,clear,Only East is listed in the outbound depot field.,East
+36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West
+37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East
+38,corrected,Two labels were issued. Dispatch voided East and validated West.,West
+39,clear,Return empty crates to East. This loaded crate ships to West.,West
+40,unresolved,The desk proposed East in place of West. Decision due at loading.,West
+41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East
+42,corrected,The loader queried whether West replaced East. Control replied: no change.,East
+43,clear,Ship with the West consignment after weighing.,West
+44,clear,Bay clerk assigned East. Awaiting a pallet number.,East
+45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West
+46,unresolved,The driver has slips for East and West. The release call is due later.,East
+47,corrected,A diversion from East to West was declined by dispatch.,East
+48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East
+49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East
+50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West
+51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West
+52,corrected,Scratch the earlier instruction to use West; load for East.,East
+53,corrected,The clerk retracted the West diversion. Original booking East stands.,East
+54,clear,The East address is the sender. Deliver to West.,West
+55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East
+56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East
+57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West
+58,clear,Waiting for a loading slot on the confirmed West service.,West
+59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West
+60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East

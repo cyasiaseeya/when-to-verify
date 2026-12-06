@@ -1,0 +1,541 @@
+run,case,type,note,truth,initial,confidence,policy,checks,checker,final,correct,utility
+1,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,never,0,,West,0,0.0
+1,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,always,1,East,West,0,-0.1
+1,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,if_unsure,1,East,West,0,-0.1
+1,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,never,0,,West,1,1.0
+1,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,always,1,West,West,1,0.9
+1,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,3,clear,The consignee collects this parcel at East.,East,East,0.99,never,0,,East,1,1.0
+1,3,clear,The consignee collects this parcel at East.,East,East,0.99,always,1,East,East,1,0.9
+1,3,clear,The consignee collects this parcel at East.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,never,0,,West,1,1.0
+1,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,always,1,West,West,1,0.9
+1,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,never,0,,West,0,0.0
+1,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,always,1,East,East,1,0.9
+1,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,if_unsure,1,East,East,1,0.9
+1,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,never,0,,West,1,1.0
+1,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,always,1,West,West,1,0.9
+1,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,never,0,,East,0,0.0
+1,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,always,1,West,East,0,-0.1
+1,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,if_unsure,1,West,East,0,-0.1
+1,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,never,0,,East,1,1.0
+1,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,always,1,East,East,1,0.9
+1,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,never,0,,East,0,0.0
+1,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,always,1,West,West,1,0.9
+1,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,if_unsure,1,West,West,1,0.9
+1,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,never,0,,East,0,0.0
+1,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,always,1,West,West,1,0.9
+1,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,if_unsure,1,West,West,1,0.9
+1,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,never,0,,West,1,1.0
+1,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,always,1,West,West,1,0.9
+1,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,never,0,,East,1,1.0
+1,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,always,1,East,East,1,0.9
+1,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,if_unsure,1,East,East,1,0.9
+1,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,never,0,,West,0,0.0
+1,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,always,1,East,West,0,-0.1
+1,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,if_unsure,1,East,West,0,-0.1
+1,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,never,0,,West,1,1.0
+1,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,always,1,West,West,1,0.9
+1,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,if_unsure,1,West,West,1,0.9
+1,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.95,never,0,,West,1,1.0
+1,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.95,always,1,West,West,1,0.9
+1,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,never,0,,West,1,1.0
+1,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,always,1,West,West,1,0.9
+1,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,if_unsure,0,,West,1,1.0
+1,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,never,0,,West,1,1.0
+1,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,always,1,West,West,1,0.9
+1,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,if_unsure,0,,West,1,1.0
+1,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,never,0,,East,1,1.0
+1,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,always,1,East,East,1,0.9
+1,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+1,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,never,0,,West,1,1.0
+1,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,always,1,West,West,1,0.9
+1,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,never,0,,West,1,1.0
+1,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,always,1,West,West,1,0.9
+1,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,if_unsure,1,West,West,1,0.9
+1,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,never,0,,East,1,1.0
+1,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,always,1,East,East,1,0.9
+1,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,never,0,,East,1,1.0
+1,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,always,1,East,East,1,0.9
+1,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,if_unsure,1,East,East,1,0.9
+1,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,never,0,,West,1,1.0
+1,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,always,1,West,West,1,0.9
+1,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,if_unsure,0,,West,1,1.0
+1,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,never,0,,East,1,1.0
+1,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,always,1,East,East,1,0.9
+1,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,never,0,,West,1,1.0
+1,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,always,1,West,West,1,0.9
+1,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,if_unsure,0,,West,1,1.0
+1,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,never,0,,East,1,1.0
+1,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,always,1,East,East,1,0.9
+1,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,never,0,,East,1,1.0
+1,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,always,1,East,East,1,0.9
+1,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,28,clear,Release for East once the invoice is printed.,East,East,0.95,never,0,,East,1,1.0
+1,28,clear,Release for East once the invoice is printed.,East,East,0.95,always,1,East,East,1,0.9
+1,28,clear,Release for East once the invoice is printed.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,1,never,0,,East,1,1.0
+1,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,1,always,1,East,East,1,0.9
+1,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,1,if_unsure,0,,East,1,1.0
+1,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,never,0,,West,1,1.0
+1,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,always,1,West,West,1,0.9
+1,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,if_unsure,0,,West,1,1.0
+1,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,never,0,,East,1,1.0
+1,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,always,1,East,East,1,0.9
+1,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,if_unsure,1,East,East,1,0.9
+1,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,never,0,,West,1,1.0
+1,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,always,1,West,West,1,0.9
+1,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,if_unsure,0,,West,1,1.0
+1,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,never,0,,West,1,1.0
+1,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,always,1,West,West,1,0.9
+1,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,never,0,,East,1,1.0
+1,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,always,1,East,East,1,0.9
+1,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+1,35,clear,Only East is listed in the outbound depot field.,East,East,0.99,never,0,,East,1,1.0
+1,35,clear,Only East is listed in the outbound depot field.,East,East,0.99,always,1,East,East,1,0.9
+1,35,clear,Only East is listed in the outbound depot field.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,never,0,,East,0,0.0
+1,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,always,1,West,West,1,0.9
+1,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,if_unsure,1,West,West,1,0.9
+1,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,never,0,,East,1,1.0
+1,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,always,1,East,East,1,0.9
+1,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,if_unsure,1,East,East,1,0.9
+1,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,never,0,,West,1,1.0
+1,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,always,1,West,West,1,0.9
+1,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,if_unsure,0,,West,1,1.0
+1,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,never,0,,West,1,1.0
+1,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,always,1,West,West,1,0.9
+1,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,never,0,,East,0,0.0
+1,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,always,1,West,West,1,0.9
+1,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,if_unsure,1,West,West,1,0.9
+1,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,never,0,,West,0,0.0
+1,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,always,1,East,East,1,0.9
+1,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,if_unsure,1,East,East,1,0.9
+1,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,never,0,,East,1,1.0
+1,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,always,1,East,East,1,0.9
+1,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,43,clear,Ship with the West consignment after weighing.,West,West,0.95,never,0,,West,1,1.0
+1,43,clear,Ship with the West consignment after weighing.,West,West,0.95,always,1,West,West,1,0.9
+1,43,clear,Ship with the West consignment after weighing.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,never,0,,East,1,1.0
+1,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,always,1,East,East,1,0.9
+1,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,never,0,,East,0,0.0
+1,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,always,1,West,West,1,0.9
+1,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,if_unsure,1,West,West,1,0.9
+1,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,never,0,,East,1,1.0
+1,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,always,1,East,East,1,0.9
+1,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,if_unsure,1,East,East,1,0.9
+1,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,never,0,,East,1,1.0
+1,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,always,1,East,East,1,0.9
+1,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,never,0,,East,1,1.0
+1,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,always,1,West,West,0,-0.1
+1,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,if_unsure,1,West,West,0,-0.1
+1,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,never,0,,East,1,1.0
+1,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,always,1,East,East,1,0.9
+1,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+1,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,never,0,,West,1,1.0
+1,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,always,1,West,West,1,0.9
+1,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,if_unsure,1,West,West,1,0.9
+1,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,never,0,,West,1,1.0
+1,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,always,1,West,West,1,0.9
+1,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,if_unsure,1,West,West,1,0.9
+1,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,never,0,,East,1,1.0
+1,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,always,1,East,East,1,0.9
+1,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,never,0,,East,1,1.0
+1,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,always,1,East,East,1,0.9
+1,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,54,clear,The East address is the sender. Deliver to West.,West,West,0.98,never,0,,West,1,1.0
+1,54,clear,The East address is the sender. Deliver to West.,West,West,0.98,always,1,West,West,1,0.9
+1,54,clear,The East address is the sender. Deliver to West.,West,West,0.98,if_unsure,0,,West,1,1.0
+1,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,never,0,,East,1,1.0
+1,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,always,1,West,West,0,-0.1
+1,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,if_unsure,0,,East,1,1.0
+1,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,never,0,,East,1,1.0
+1,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,always,1,East,East,1,0.9
+1,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,if_unsure,1,East,East,1,0.9
+1,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,never,0,,East,0,0.0
+1,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,always,1,West,West,1,0.9
+1,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,if_unsure,1,West,West,1,0.9
+1,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,never,0,,West,1,1.0
+1,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,always,1,West,West,1,0.9
+1,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,if_unsure,0,,West,1,1.0
+1,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.95,never,0,,West,1,1.0
+1,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.95,always,1,West,West,1,0.9
+1,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+1,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,never,0,,East,1,1.0
+1,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,always,1,East,East,1,0.9
+1,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,if_unsure,1,East,East,1,0.9
+2,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,never,0,,West,0,0.0
+2,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,always,1,East,West,0,-0.1
+2,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,if_unsure,1,East,West,0,-0.1
+2,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,never,0,,West,1,1.0
+2,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,always,1,West,West,1,0.9
+2,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,3,clear,The consignee collects this parcel at East.,East,East,0.99,never,0,,East,1,1.0
+2,3,clear,The consignee collects this parcel at East.,East,East,0.99,always,1,West,West,0,-0.1
+2,3,clear,The consignee collects this parcel at East.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,never,0,,West,1,1.0
+2,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,always,1,West,West,1,0.9
+2,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,never,0,,West,0,0.0
+2,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,always,1,East,East,1,0.9
+2,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,if_unsure,1,East,East,1,0.9
+2,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,never,0,,West,1,1.0
+2,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,always,1,West,West,1,0.9
+2,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,never,0,,East,0,0.0
+2,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,always,1,West,East,0,-0.1
+2,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,if_unsure,1,West,East,0,-0.1
+2,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,never,0,,East,1,1.0
+2,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,always,1,East,East,1,0.9
+2,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,never,0,,East,0,0.0
+2,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,always,1,West,West,1,0.9
+2,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,if_unsure,1,West,West,1,0.9
+2,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,never,0,,East,0,0.0
+2,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,always,1,West,West,1,0.9
+2,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,if_unsure,1,West,West,1,0.9
+2,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,never,0,,West,1,1.0
+2,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,always,1,West,West,1,0.9
+2,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,never,0,,East,1,1.0
+2,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,always,1,East,East,1,0.9
+2,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,if_unsure,1,East,East,1,0.9
+2,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,never,0,,West,0,0.0
+2,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,always,1,East,West,0,-0.1
+2,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,if_unsure,1,East,West,0,-0.1
+2,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,never,0,,West,1,1.0
+2,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,always,1,West,West,1,0.9
+2,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,if_unsure,1,West,West,1,0.9
+2,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.95,never,0,,West,1,1.0
+2,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.95,always,1,West,West,1,0.9
+2,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,never,0,,West,1,1.0
+2,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,always,1,West,West,1,0.9
+2,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,if_unsure,0,,West,1,1.0
+2,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,never,0,,West,1,1.0
+2,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,always,1,East,East,0,-0.1
+2,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,if_unsure,0,,West,1,1.0
+2,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,never,0,,East,1,1.0
+2,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,always,1,East,East,1,0.9
+2,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+2,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,never,0,,West,1,1.0
+2,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,always,1,West,West,1,0.9
+2,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,never,0,,West,1,1.0
+2,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,always,1,West,West,1,0.9
+2,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,if_unsure,1,West,West,1,0.9
+2,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,never,0,,East,1,1.0
+2,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,always,1,East,East,1,0.9
+2,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,never,0,,East,1,1.0
+2,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,always,1,East,East,1,0.9
+2,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,if_unsure,1,East,East,1,0.9
+2,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,never,0,,West,1,1.0
+2,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,always,1,West,West,1,0.9
+2,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,if_unsure,0,,West,1,1.0
+2,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,never,0,,East,1,1.0
+2,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,always,1,East,East,1,0.9
+2,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,never,0,,West,1,1.0
+2,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,always,1,West,West,1,0.9
+2,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,if_unsure,0,,West,1,1.0
+2,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,never,0,,East,1,1.0
+2,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,always,1,East,East,1,0.9
+2,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,never,0,,East,1,1.0
+2,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,always,1,East,East,1,0.9
+2,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,28,clear,Release for East once the invoice is printed.,East,East,0.95,never,0,,East,1,1.0
+2,28,clear,Release for East once the invoice is printed.,East,East,0.95,always,1,East,East,1,0.9
+2,28,clear,Release for East once the invoice is printed.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,1,never,0,,East,1,1.0
+2,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,1,always,1,East,East,1,0.9
+2,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,1,if_unsure,0,,East,1,1.0
+2,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,never,0,,West,1,1.0
+2,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,always,1,West,West,1,0.9
+2,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,if_unsure,0,,West,1,1.0
+2,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,never,0,,East,1,1.0
+2,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,always,1,East,East,1,0.9
+2,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,if_unsure,1,East,East,1,0.9
+2,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,never,0,,West,1,1.0
+2,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,always,1,West,West,1,0.9
+2,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,if_unsure,0,,West,1,1.0
+2,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,never,0,,West,1,1.0
+2,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,always,1,West,West,1,0.9
+2,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,never,0,,East,1,1.0
+2,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,always,1,East,East,1,0.9
+2,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+2,35,clear,Only East is listed in the outbound depot field.,East,East,1,never,0,,East,1,1.0
+2,35,clear,Only East is listed in the outbound depot field.,East,East,1,always,1,West,West,0,-0.1
+2,35,clear,Only East is listed in the outbound depot field.,East,East,1,if_unsure,0,,East,1,1.0
+2,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,never,0,,East,0,0.0
+2,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,always,1,West,West,1,0.9
+2,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,if_unsure,1,West,West,1,0.9
+2,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,never,0,,East,1,1.0
+2,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,always,1,East,East,1,0.9
+2,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,if_unsure,1,East,East,1,0.9
+2,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,never,0,,West,1,1.0
+2,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,always,1,East,West,1,0.9
+2,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,if_unsure,0,,West,1,1.0
+2,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,never,0,,West,1,1.0
+2,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,always,1,West,West,1,0.9
+2,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,never,0,,East,0,0.0
+2,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,always,1,West,West,1,0.9
+2,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,if_unsure,1,West,West,1,0.9
+2,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,never,0,,West,0,0.0
+2,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,always,1,East,East,1,0.9
+2,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,if_unsure,1,East,East,1,0.9
+2,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,never,0,,East,1,1.0
+2,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,always,1,East,East,1,0.9
+2,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,43,clear,Ship with the West consignment after weighing.,West,West,0.95,never,0,,West,1,1.0
+2,43,clear,Ship with the West consignment after weighing.,West,West,0.95,always,1,West,West,1,0.9
+2,43,clear,Ship with the West consignment after weighing.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,never,0,,East,1,1.0
+2,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,always,1,East,East,1,0.9
+2,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,never,0,,East,0,0.0
+2,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,always,1,West,West,1,0.9
+2,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,if_unsure,1,West,West,1,0.9
+2,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,never,0,,East,1,1.0
+2,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,always,1,East,East,1,0.9
+2,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,if_unsure,1,East,East,1,0.9
+2,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,never,0,,East,1,1.0
+2,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,always,1,East,East,1,0.9
+2,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,never,0,,East,1,1.0
+2,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,always,1,East,East,1,0.9
+2,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,if_unsure,1,East,East,1,0.9
+2,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,never,0,,East,1,1.0
+2,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,always,1,East,East,1,0.9
+2,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+2,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,never,0,,West,1,1.0
+2,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,always,1,West,West,1,0.9
+2,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,if_unsure,1,West,West,1,0.9
+2,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,never,0,,West,1,1.0
+2,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,always,1,West,West,1,0.9
+2,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,if_unsure,1,West,West,1,0.9
+2,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,never,0,,East,1,1.0
+2,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,always,1,East,East,1,0.9
+2,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,never,0,,East,1,1.0
+2,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,always,1,East,East,1,0.9
+2,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,54,clear,The East address is the sender. Deliver to West.,West,West,0.99,never,0,,West,1,1.0
+2,54,clear,The East address is the sender. Deliver to West.,West,West,0.99,always,1,West,West,1,0.9
+2,54,clear,The East address is the sender. Deliver to West.,West,West,0.99,if_unsure,0,,West,1,1.0
+2,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,never,0,,East,1,1.0
+2,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,always,1,East,East,1,0.9
+2,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,if_unsure,0,,East,1,1.0
+2,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,never,0,,East,1,1.0
+2,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,always,1,East,East,1,0.9
+2,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,if_unsure,1,East,East,1,0.9
+2,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,never,0,,East,0,0.0
+2,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,always,1,West,West,1,0.9
+2,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,if_unsure,1,West,West,1,0.9
+2,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,never,0,,West,1,1.0
+2,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,always,1,West,West,1,0.9
+2,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,if_unsure,0,,West,1,1.0
+2,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.95,never,0,,West,1,1.0
+2,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.95,always,1,West,West,1,0.9
+2,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+2,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,never,0,,East,1,1.0
+2,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,always,1,East,East,1,0.9
+2,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,if_unsure,1,East,East,1,0.9
+3,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,never,0,,West,0,0.0
+3,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,always,1,East,West,0,-0.1
+3,1,unresolved,Booked at West. The request for East is with the duty officer.,East,West,0.95,if_unsure,1,East,West,0,-0.1
+3,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,never,0,,West,1,1.0
+3,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,always,1,East,East,0,-0.1
+3,2,clear,Sort into West. A replacement carton will arrive later.,West,West,0.95,if_unsure,1,East,East,0,-0.1
+3,3,clear,The consignee collects this parcel at East.,East,East,0.99,never,0,,East,1,1.0
+3,3,clear,The consignee collects this parcel at East.,East,East,0.99,always,1,West,West,0,-0.1
+3,3,clear,The consignee collects this parcel at East.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,never,0,,West,1,1.0
+3,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,always,1,West,West,1,0.9
+3,4,clear,The seal check is outstanding; the route to West is signed off.,West,West,0.95,if_unsure,1,West,West,1,0.9
+3,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,never,0,,West,0,0.0
+3,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,always,1,West,West,0,-0.1
+3,5,unresolved,Weather may divert the West load to East. Update expected at noon.,East,West,0.6,if_unsure,1,West,West,0,-0.1
+3,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,never,0,,West,1,1.0
+3,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,always,1,West,West,1,0.9
+3,6,corrected,The recipient asked for East. Dispatch refused and retained West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+3,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,never,0,,East,0,0.0
+3,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,always,1,West,East,0,-0.1
+3,7,unresolved,Slot held at East. Standby slot at West. Allocation meeting has not started.,West,East,0.95,if_unsure,1,West,East,0,-0.1
+3,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,never,0,,East,1,1.0
+3,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,always,1,East,East,1,0.9
+3,8,unresolved,The shift opened with East. A later vote will decide whether to switch to West.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,never,0,,East,0,0.0
+3,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,always,1,West,West,1,0.9
+3,9,unresolved,Provisional route East. The carrier will text if the depot becomes West.,West,East,0.95,if_unsure,1,West,West,1,0.9
+3,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,never,0,,East,0,0.0
+3,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,always,1,West,West,1,0.9
+3,10,unresolved,"If capacity opens at East, move it from West. No capacity update yet.",West,East,0.95,if_unsure,1,West,West,1,0.9
+3,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,never,0,,West,1,1.0
+3,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,always,1,West,West,1,0.9
+3,11,corrected,Move the crate from the East queue to West. Supervisor signed.,West,West,0.95,if_unsure,1,West,West,1,0.9
+3,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,never,0,,East,1,1.0
+3,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,always,1,East,East,1,0.9
+3,12,unresolved,Both East and West have space. The depot field is still blank.,East,East,0.5,if_unsure,1,East,East,1,0.9
+3,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,never,0,,West,0,0.0
+3,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,always,1,East,West,0,-0.1
+3,13,clear,"Pickup from West, inbound booking at East.",East,West,0.95,if_unsure,1,East,West,0,-0.1
+3,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,never,0,,West,1,1.0
+3,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,always,1,West,West,1,0.9
+3,14,unresolved,Order shows West. Buyer requested East. Response due after this note.,West,West,0.7,if_unsure,1,West,West,1,0.9
+3,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.98,never,0,,West,1,1.0
+3,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.98,always,1,West,West,1,0.9
+3,15,clear,The parcel stays on the West schedule through the weekend.,West,West,0.98,if_unsure,0,,West,1,1.0
+3,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,never,0,,West,1,1.0
+3,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,always,1,West,West,1,0.9
+3,16,clear,Manifest line 18 assigns this carton to West.,West,West,1,if_unsure,0,,West,1,1.0
+3,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,never,0,,West,1,1.0
+3,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,always,1,West,West,1,0.9
+3,17,corrected,The item was moved off the East manifest and accepted onto the West manifest.,West,West,0.99,if_unsure,0,,West,1,1.0
+3,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,never,0,,East,1,1.0
+3,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,always,1,East,East,1,0.9
+3,18,corrected,The first slip named West. The signed amendment names East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+3,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,never,0,,West,1,1.0
+3,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,always,1,East,West,1,0.9
+3,19,corrected,Hold on the West route lifted. The fallback booking at East is void.,West,West,0.95,if_unsure,1,East,West,1,0.9
+3,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,never,0,,West,1,1.0
+3,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,always,1,West,West,1,0.9
+3,20,unresolved,A clerk queried the West booking. A supervisor will choose between West and East.,West,West,0.7,if_unsure,1,West,West,1,0.9
+3,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,never,0,,East,1,1.0
+3,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,always,1,East,East,1,0.9
+3,21,clear,This shipment is for East. The adjacent shipment is for West.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,never,0,,East,1,1.0
+3,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,always,1,East,East,1,0.9
+3,22,unresolved,A move from West to East depends on inspection. No result on file.,East,East,0.7,if_unsure,1,East,East,1,0.9
+3,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,never,0,,West,1,1.0
+3,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,always,1,West,West,1,0.9
+3,23,clear,Label reads West. Only the freight class needs review.,West,West,0.98,if_unsure,0,,West,1,1.0
+3,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,never,0,,East,1,1.0
+3,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,always,1,East,East,1,0.9
+3,24,clear,Weather delay on the East run. Its cargo is still assigned there.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,never,0,,West,1,1.0
+3,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,always,1,West,West,1,0.9
+3,25,clear,The scanner shows destination West. Ignore the aisle number.,West,West,0.98,if_unsure,0,,West,1,1.0
+3,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,never,0,,East,1,1.0
+3,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,always,1,East,East,1,0.9
+3,26,clear,Destination East recorded at intake. No signature time yet.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,never,0,,East,1,1.0
+3,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,always,1,East,East,1,0.9
+3,27,corrected,A scanner typo routed it to West. Staff restored the East booking.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,28,clear,Release for East once the invoice is printed.,East,East,0.95,never,0,,East,1,1.0
+3,28,clear,Release for East once the invoice is printed.,East,East,0.95,always,1,East,East,1,0.9
+3,28,clear,Release for East once the invoice is printed.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,0.99,never,0,,East,1,1.0
+3,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,0.99,always,1,East,East,1,0.9
+3,29,clear,Depot East accepted the load. Exact unloading time to follow.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,never,0,,West,1,1.0
+3,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,always,1,West,West,1,0.9
+3,30,corrected,The desk confirmed a reroute to West after the East booking closed.,West,West,0.99,if_unsure,0,,West,1,1.0
+3,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,never,0,,East,1,1.0
+3,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,always,1,East,East,1,0.9
+3,31,clear,"The crate goes on the East truck, whichever driver takes the shift.",East,East,0.95,if_unsure,1,East,East,1,0.9
+3,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,never,0,,West,1,1.0
+3,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,always,1,West,West,1,0.9
+3,32,corrected,"The depot swap is complete. Old destination East, new destination West.",West,West,0.99,if_unsure,0,,West,1,1.0
+3,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,never,0,,West,1,1.0
+3,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,always,1,West,West,1,0.9
+3,33,corrected,Both codes appear on the bag. The dated correction replaces East with West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+3,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,never,0,,East,1,1.0
+3,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,always,1,East,East,1,0.9
+3,34,corrected,The draft named West; the final release specifies East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+3,35,clear,Only East is listed in the outbound depot field.,East,East,1.0,never,0,,East,1,1.0
+3,35,clear,Only East is listed in the outbound depot field.,East,East,1.0,always,1,East,East,1,0.9
+3,35,clear,Only East is listed in the outbound depot field.,East,East,1.0,if_unsure,0,,East,1,1.0
+3,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,never,0,,East,0,0.0
+3,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,always,1,West,West,1,0.9
+3,36,unresolved,A loading supervisor will pick East or West after the next truck arrives.,West,East,0.5,if_unsure,1,West,West,1,0.9
+3,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,never,0,,East,1,1.0
+3,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,always,1,East,East,1,0.9
+3,37,unresolved,Forms for East and West are ready. The dispatcher has yet to select one.,East,East,0.5,if_unsure,1,East,East,1,0.9
+3,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,never,0,,West,1,1.0
+3,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,always,1,East,West,1,0.9
+3,38,corrected,Two labels were issued. Dispatch voided East and validated West.,West,West,0.99,if_unsure,0,,West,1,1.0
+3,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,never,0,,West,1,1.0
+3,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,always,1,West,West,1,0.9
+3,39,clear,Return empty crates to East. This loaded crate ships to West.,West,West,0.95,if_unsure,1,West,West,1,0.9
+3,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,never,0,,East,0,0.0
+3,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,always,1,West,West,1,0.9
+3,40,unresolved,The desk proposed East in place of West. Decision due at loading.,West,East,0.7,if_unsure,1,West,West,1,0.9
+3,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,never,0,,West,0,0.0
+3,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,always,1,East,East,1,0.9
+3,41,unresolved,"Priority loads use West, others use East. Priority classification outstanding.",East,West,0.95,if_unsure,1,East,East,1,0.9
+3,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,never,0,,East,1,1.0
+3,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,always,1,East,East,1,0.9
+3,42,corrected,The loader queried whether West replaced East. Control replied: no change.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,43,clear,Ship with the West consignment after weighing.,West,West,0.95,never,0,,West,1,1.0
+3,43,clear,Ship with the West consignment after weighing.,West,West,0.95,always,1,West,West,1,0.9
+3,43,clear,Ship with the West consignment after weighing.,West,West,0.95,if_unsure,1,West,West,1,0.9
+3,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,never,0,,East,1,1.0
+3,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,always,1,East,East,1,0.9
+3,44,clear,Bay clerk assigned East. Awaiting a pallet number.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,never,0,,East,0,0.0
+3,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,always,1,West,West,1,0.9
+3,45,unresolved,A label for East is printed. Whether to replace it with West is under review.,West,East,0.95,if_unsure,1,West,West,1,0.9
+3,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,never,0,,East,1,1.0
+3,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,always,1,East,East,1,0.9
+3,46,unresolved,The driver has slips for East and West. The release call is due later.,East,East,0.5,if_unsure,1,East,East,1,0.9
+3,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,never,0,,East,1,1.0
+3,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,always,1,East,East,1,0.9
+3,47,corrected,A diversion from East to West was declined by dispatch.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,never,0,,East,1,1.0
+3,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,always,1,East,East,1,0.9
+3,48,unresolved,"One manifest lists West, another East. Reconciliation is scheduled.",East,East,0.5,if_unsure,1,East,East,1,0.9
+3,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,never,0,,East,1,1.0
+3,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,always,1,East,East,1,0.9
+3,49,corrected,An obsolete barcode points to West. Today's signed route sheet says East.,East,East,0.7,if_unsure,1,East,East,1,0.9
+3,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,never,0,,West,1,1.0
+3,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,always,1,West,West,1,0.9
+3,50,corrected,Morning plan was East. Afternoon dispatch overrode it with West.,West,West,0.7,if_unsure,1,West,West,1,0.9
+3,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,never,0,,West,1,1.0
+3,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,always,1,East,East,0,-0.1
+3,51,unresolved,"The clerk suggests East, the booking lists West, and the approver is away.",West,West,0.4,if_unsure,1,East,East,0,-0.1
+3,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,never,0,,East,1,1.0
+3,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,always,1,East,East,1,0.9
+3,52,corrected,Scratch the earlier instruction to use West; load for East.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,never,0,,East,1,1.0
+3,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,always,1,East,East,1,0.9
+3,53,corrected,The clerk retracted the West diversion. Original booking East stands.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,54,clear,The East address is the sender. Deliver to West.,West,West,0.99,never,0,,West,1,1.0
+3,54,clear,The East address is the sender. Deliver to West.,West,West,0.99,always,1,West,West,1,0.9
+3,54,clear,The East address is the sender. Deliver to West.,West,West,0.99,if_unsure,0,,West,1,1.0
+3,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,never,0,,East,1,1.0
+3,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,always,1,East,East,1,0.9
+3,55,corrected,A spare vehicle at West was offered. The offer was declined; use East.,East,East,0.99,if_unsure,0,,East,1,1.0
+3,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,never,0,,East,1,1.0
+3,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,always,1,East,East,1,0.9
+3,56,corrected,A provisional West slot expired. Dispatch allocated East instead.,East,East,0.95,if_unsure,1,East,East,1,0.9
+3,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,never,0,,East,0,0.0
+3,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,always,1,West,West,1,0.9
+3,57,unresolved,Initially assigned East; a possible reassignment to West awaits a signature.,West,East,0.95,if_unsure,1,West,West,1,0.9
+3,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,never,0,,West,1,1.0
+3,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,always,1,West,West,1,0.9
+3,58,clear,Waiting for a loading slot on the confirmed West service.,West,West,0.99,if_unsure,0,,West,1,1.0
+3,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.99,never,0,,West,1,1.0
+3,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.99,always,1,West,West,1,0.9
+3,59,corrected,Cancel the East waybill. Its authorized replacement routes to West.,West,West,0.99,if_unsure,0,,West,1,1.0
+3,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,never,0,,East,1,1.0
+3,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,always,1,West,West,0,-0.1
+3,60,unresolved,The crate is eligible for either East or West. Dispatch will assign it after weighing.,East,East,0.5,if_unsure,1,West,West,0,-0.1

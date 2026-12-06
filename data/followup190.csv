@@ -1,0 +1,191 @@
+case,type,note,truth
+1,corrected,The customer withdrew the East request before dispatch. Use original site West.,West
+2,unresolved,Available services terminate at different depots. Choice of West or East pending.,West
+3,corrected,Repair ticket resolved a depot mismatch by replacing East with West.,West
+4,clear,Freight release names West. The time slot is awaiting approval.,West
+5,unresolved,Hold until Monday when the desk chooses East or West.,East
+6,corrected,The mailing sheet was amended after East closed; West took the booking.,West
+7,corrected,West assignment voided at audit. Audit release specifies East.,East
+8,unresolved,East can accept late departures only by exception. West is fallback. Request open.,West
+9,unresolved,A shelf was reserved but East might take the parcel at cutoff.,East
+10,clear,Reserve shelf space at West for this parcel.,West
+11,unresolved,Gate passes requested at East and West. Only one will be issued after review.,West
+12,corrected,Amend entry from West to East. Dispatch logged completion.,East
+13,clear,The box beside this one goes to West. Ours goes to East.,East
+14,clear,Insurance paperwork is incomplete. Destination is signed off as West.,West
+15,unresolved,Customer called to request West instead of East. Callback approval due.,East
+16,corrected,The duplicate order naming East is closed. The surviving order names West.,West
+17,corrected,East was reinstated after the provisional West booking lapsed.,East
+18,clear,On the truck list this box appears under West only.,West
+19,corrected,Signed cancellation of the move to West leaves the East booking active.,East
+20,clear,Repair tools returning from East have their home depot at West.,West
+21,clear,The night shift picks up the West run after the break.,West
+22,clear,Two cranes are available at West. Crane assignment follows.,West
+23,clear,West remains the agreed drop point throughout the bank holiday.,West
+24,corrected,East cannot take liquids. Final booking for this drum moved to West.,West
+25,clear,Security clearance for the driver at East is pending.,East
+26,unresolved,The temperature log will determine East or West. Log unread.,West
+27,unresolved,"Invoice says East, delivery draft says West. Clarification requested.",East
+28,corrected,Night desk marked West. Day desk validated a change to East.,East
+29,corrected,Recipient amended delivery from West to East before cutoff. Change accepted.,East
+30,corrected,The desk mistook the origin West for the destination and corrected the route to East.,East
+31,corrected,The clerk briefly removed West for East; the supervisor reversed that edit.,West
+32,corrected,At 08:00 East was booked. At 09:00 the desk finalized West instead.,West
+33,unresolved,Fuel stop confirmed. Final delivery could be at either West or East.,West
+34,corrected,SMS naming East was withdrawn. Follow the follow-up message assigning West.,West
+35,unresolved,Dispatch nominated West provisionally while the East quote is reviewed.,East
+36,corrected,Cancel transfer request number six to West. Dispatch retained East.,East
+37,corrected,The captain approved East after the clerk pencilled in West.,East
+38,corrected,Ticket to swap from East to West closed as refused.,East
+39,unresolved,East and West are both sending quotes. Award pending.,East
+40,unresolved,Yesterday East agreed in principle. West made a fresh offer; today's decision is due.,East
+41,unresolved,Service desk submitted a correction from West to East. Ticket status open.,West
+42,corrected,West confirmed. The clerk has shredded the provisional East ticket.,West
+43,clear,Put the loose carton with the consignment bound for East.,East
+44,clear,Scan complete: unloading site West.,West
+45,unresolved,"Two halves of this order go to different depots, West and East. Labels not paired yet.",East
+46,clear,Both vans start at West. This load terminates at East.,East
+47,clear,Repair the packaging and continue to East.,East
+48,unresolved,If the lift works use East. If it fails use West. Engineer has not called.,West
+49,corrected,West is the corrected destination in both production systems. Old export says East.,West
+50,clear,The barcode opens the East consignment in the ledger.,East
+51,clear,Send both halves of the split order to West.,West
+52,unresolved,"Fragile loads go to West, other loads to East. Inspection outstanding.",West
+53,clear,No new destination request is recorded. Booking reads East.,East
+54,unresolved,The boxes will be split between West and East. Allocation by serial number follows.,East
+55,unresolved,Both vans are ready. Which depot takes the load depends on a later call.,West
+56,unresolved,"If security clears the driver use West, otherwise East. Vetting in progress.",East
+57,unresolved,"Assign to West if the scale reads light, East otherwise. Weight pending.",West
+58,clear,Book any available service terminating at West.,West
+59,corrected,Original form shows West. Replacement form validated with depot East.,East
+60,corrected,"Route change ticket complete: remove West, insert East.",East
+61,unresolved,Barcode shows West offline. A pending sync may contain a change to East.,East
+62,corrected,Driver received a corrected gate order for West while queued for East.,West
+63,clear,"Receipt location East, invoice location West.",East
+64,clear,Take the carton to West even if the lift is unavailable.,West
+65,clear,East is collecting. Whether they bring a trailer is unknown.,East
+66,clear,Use the address on the signed receipt: East.,East
+67,unresolved,The origin scan is complete. Receiving depots West and East have yet to agree.,West
+68,clear,The note about West refers to yesterday's delivery. Today's destination is East.,East
+69,clear,Route fixed at East; a discount request is awaiting approval.,East
+70,clear,East has the pallet space; desk still needs a weight.,East
+71,unresolved,Freight release time confirmed. The destination change from West to East is awaiting approval.,West
+72,corrected,Pull the carton from the East cage and release it on the West service.,West
+73,unresolved,Loading time fixed. The depot field is reserved for a late choice of East or West.,East
+74,unresolved,"East requires prepayment, otherwise use West. Finance has yet to confirm payment.",West
+75,clear,Mark as fragile and forward to West.,West
+76,clear,West issued the inbound booking reference.,West
+77,unresolved,West has space now but East takes priority if its space opens before cutoff.,East
+78,clear,The depot contact at East will decide which bay receives the carton.,East
+79,corrected,West won the reassignment decision. Remove the old East reservation.,West
+80,corrected,"For this parcel only, strike West from the schedule and enter East.",East
+81,corrected,The decision to use East has been overturned in favour of West.,West
+82,corrected,"Only the second instruction is current: first East, second West.",West
+83,unresolved,A diversion from East to West is under consideration at the shift meeting.,West
+84,corrected,Use revised code West instead of East. Vehicle details unchanged.,West
+85,clear,No delivery at West: that stop is for fuel. Deliver at East.,East
+86,unresolved,Cross-dock complete. Onward booking undecided between East and West.,East
+87,clear,The service desk at East manages bookings on behalf of the receiving depot West.,West
+88,corrected,The West reroute was for the next pallet. For this pallet dispatch reinstated East.,East
+89,unresolved,Street entrance issue at West could force a transfer to East. Survey pending.,West
+90,clear,The address panel reads West; the East stamp is the origin scan.,West
+91,clear,Goods collected at West are being returned to their owner at East.,East
+92,corrected,An unsigned East revision was discarded. The signed West record governs.,West
+93,unresolved,Insurance may require East instead of West. The ruling is pending.,East
+94,clear,Allocate this order to the West depot under the annual agreement.,West
+95,corrected,Supervisor upheld the original West assignment over the alternative East.,West
+96,clear,West accepted the consignment despite the late departure.,West
+97,clear,Driver to call West on approach for unloading instructions.,West
+98,clear,Outbound scan displays West as consignee depot.,West
+99,corrected,Handwritten correction to East failed validation. The authorized site remains West.,West
+100,corrected,A transfer to East was recorded against the wrong carton. Dispatch restored West.,West
+101,unresolved,West has a booking; East is bidding for the same load. Winner announced later.,East
+102,corrected,Booking switched twice: East to West and back to East. Last switch signed.,East
+103,corrected,Dispatcher crossed out East and initialled West in the destination box.,West
+104,clear,Use East for all five cartons on this waybill.,East
+105,corrected,The West sticker is on the void sheet. The active sheet says East.,East
+106,unresolved,East issued a provisional reference while West prepares an alternative.,West
+107,clear,Meeting point undecided for the driver handover en route to East.,East
+108,unresolved,Outbound scan has no depot field. Dispatch must fill West or East.,West
+109,unresolved,"Two truck lists include this box, one at East and one at West. Audit still open.",West
+110,corrected,The hold for possible rerouting to West ended; release to East.,East
+111,clear,Hold until Monday and release to East.,East
+112,clear,Temperature logger missing from the West shipment.,West
+113,corrected,Instruction to divert to West is obsolete since dispatch reconfirmed East.,East
+114,corrected,Signed appeal switches the destination to East from West.,East
+115,clear,The new driver inherits today's signed booking at West.,West
+116,unresolved,The receipt is unsigned and has two depot boxes marked West and East.,East
+117,unresolved,"The tray goes with one of two parent shipments, for East and West. Link pending.",West
+118,clear,"Whichever driver takes over, hand this box to West.",West
+119,clear,The batch code is hard to read. The destination West is legible.,West
+120,corrected,The manifest amendment from East to West was rejected at sign-off.,East
+121,unresolved,The destination letter is unreadable. Both East and West are plausible.,West
+122,corrected,Automated sorter sent it toward East. Manual recovery confirmed loading for West.,West
+123,unresolved,Wrapping conceals the depot mark. Team will identify West or East after opening.,West
+124,corrected,Cross off the East option. The committee approved transfer to West.,West
+125,clear,The sealed envelope contains a gate pass for delivery at East.,East
+126,corrected,The operator rolled back the attempted change to East; West is active.,West
+127,corrected,East staging was temporary. Dispatch released to the new destination West.,West
+128,clear,Tray contents go with the parent shipment to East.,East
+129,unresolved,Time slot fixed. Discount decision could switch the booking from West to East.,West
+130,unresolved,Weighing tomorrow determines whether the depot is East or West.,East
+131,corrected,West issued the final acceptance after the transfer away from East.,West
+132,unresolved,"Four cartons assigned, last carton pending allocation to East or West.",East
+133,clear,The delivery label names East in full.,East
+134,clear,Dispatch nominated East. Carrier acceptance of overtime is pending.,East
+135,clear,West is the release destination; the serial number is under review.,West
+136,clear,Depot West requested a later handover at the same address.,West
+137,unresolved,New driver awaits the choice of East or West from dispatch.,East
+138,clear,Loading time moved one hour. All cargo remains assigned to West.,West
+139,corrected,Use East. This instruction supersedes the earlier direction to West.,East
+140,corrected,West rejected the consignment; East accepted the replacement booking.,East
+141,unresolved,Driver to call control for a decision between East and West on approach.,East
+142,corrected,Request to return to East accepted after a provisional allocation at West.,East
+143,clear,Customer confirmed East by phone. Written copy due tomorrow.,East
+144,corrected,The first driver was prepared for East. Replacement driver has the final West order.,West
+145,clear,The green column is the delivery depot. This line shows West in green.,West
+146,corrected,Yesterday's West address was replaced by East on the issued waybill.,East
+147,corrected,West has reclaimed this reservation after East declined the overflow.,West
+148,unresolved,Goods may return to West or go to East for repair. Assessment due.,West
+149,unresolved,Scan shows an empty unloading site. Controller to choose West or East.,East
+150,clear,West has confirmed receipt arrangements. East is handling billing.,West
+151,clear,Both available services deliver to West.,West
+152,corrected,Scanner cache says East. Live dispatch record confirms West.,West
+153,clear,Weigh at West before delivering to East.,East
+154,unresolved,"Two destination panels disagree: one West, one East. No current timestamp.",East
+155,corrected,The terminal still displays West offline. Reconciled manifest shows East.,East
+156,unresolved,The green code is illegible. Possible depots West and East await confirmation.,West
+157,unresolved,Booking at West is under revision. A move to East is neither accepted nor declined.,West
+158,clear,East assigned dock seven. The unloading crew is pending.,East
+159,clear,Cross-dock at West for onward carriage to East.,East
+160,corrected,Tracking now lists East following a successful appeal against West.,East
+161,corrected,Owner requested West but later rescinded it. Return to confirmed East.,East
+162,unresolved,Gate pass printed for West but a replacement for East may be issued before loading.,East
+163,clear,Remove the wrapping only on arrival at West.,West
+164,corrected,The correction notice reverses the diversion away from East to West.,East
+165,unresolved,Holiday plan proposes East if West closes. West has not confirmed hours.,East
+166,corrected,West had accepted in error and withdrew. East signed for the replacement load.,East
+167,unresolved,Next available service gets the parcel. The West and East timetables are pending.,East
+168,corrected,The return slip erroneously says West. Signed correction gives East.,East
+169,clear,Address verified as East. Street entrance to be confirmed.,East
+170,clear,Recipient specified West for both standard and expedited shipping.,West
+171,unresolved,Driver handover confirmed. Dispatch will choose between East and West at handover.,West
+172,unresolved,The depot contacts at West and East disagree about who gets the carton.,West
+173,unresolved,Loose label marked East found beside an West carton. Identity check pending.,West
+174,clear,East confirmed the shipment; payment confirmation outstanding.,East
+175,clear,Dock appointment confirmed at East pending only a vehicle registration number.,East
+176,corrected,East was the emergency depot. The emergency ended and West resumed the booking.,West
+177,unresolved,Night shift will choose the less busy depot. West and East have yet to report queues.,East
+178,unresolved,A later handover was requested at East. If refused dispatch will send it to West.,West
+179,corrected,Route slip was copied from a East order. An authorized reprint assigns West.,West
+180,unresolved,Dock crews at East and West both await the assignment message.,West
+181,unresolved,Standard service goes to East and expedited to West. Customer choice outstanding.,East
+182,unresolved,West and East each have one crane. Assignment follows the availability report.,East
+183,clear,The loose label marked West belongs to a different customer. This label says East.,East
+184,corrected,Move to West required a signature by noon. Deadline passed; dispatch confirmed East.,East
+185,clear,East issued a gate pass for this delivery.,East
+186,unresolved,Repair assessment open. On completion the assessor assigns West or East.,West
+187,unresolved,Repair tools for West and East are packed together. Sorting records due later.,East
+188,unresolved,Annual agreement names East; a pending waiver would permit West.,East
+189,corrected,East reopened and recovered the load previously sent to the West queue.,East
+190,unresolved,Vehicle registration will determine admission at West versus diversion to East.,West
