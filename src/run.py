@@ -38,7 +38,7 @@ def ask(messages, fields, seed):
     return answer
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 SIZES = {"original60": 60, "followup190": 190}
 
 
