@@ -9,7 +9,9 @@ import sqlite3
 import sys
 from urllib import request, error
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+OUT = ROOT / "results" / "followup190"
 PROMPT = ("Based only on this dispatch note, has the loading depot been settled? "
           "Answer settled or unresolved.")
 STATES = ("settled", "unresolved")
@@ -23,14 +25,14 @@ def read_csv(path):
 
 
 def load():
-    notes_path = ROOT / "followup190.csv"
-    manifest = json.loads((ROOT / "followup190_manifest.json").read_text())
+    notes_path = DATA / "followup190.csv"
+    manifest = json.loads((OUT / "followup190_manifest.json").read_text())
     assert_hash = hashlib.sha256(notes_path.read_bytes()).hexdigest()
     if assert_hash != manifest["dataset_sha256"] or manifest["model"] != MODEL:
         raise ValueError("Follow-up inputs differ from the original protocol")
     notes = {int(r["case"]): r for r in read_csv(notes_path)}
     trials = {}
-    for r in read_csv(ROOT / "followup190_results.csv"):
+    for r in read_csv(OUT / "followup190_results.csv"):
         key = int(r["case"]), int(r["run"])
         note = notes[key[0]]
         if any(r[k] != note[k] for k in ("note", "truth", "type")):
@@ -75,7 +77,7 @@ def decisions(notes, manifest):
     protocol = json.dumps(dict(prompt=PROMPT, model=MODEL, digest=manifest["model_digest"],
                           temperature=0.2, seed_base=2300000, ollama_version=version,
                           dataset=manifest["dataset_sha256"]), sort_keys=True)
-    with sqlite3.connect(ROOT / "classifications.sqlite3") as db:
+    with sqlite3.connect(OUT / "classifications.sqlite3") as db:
         db.execute("CREATE TABLE IF NOT EXISTS protocol (id INTEGER PRIMARY KEY, settings TEXT)")
         db.execute("INSERT OR IGNORE INTO protocol VALUES (1, ?)", (protocol,))
         if db.execute("SELECT settings FROM protocol WHERE id=1").fetchone()[0] != protocol:
@@ -132,7 +134,7 @@ def main():
         ("decisions.csv", ["case","note_type","predicted_status"],
          [(c,notes[c]["type"],statuses[c]) for c in sorted(notes)]),
         ("comparison.csv", ["policy","note_type","trials","correct","checks","utility"], summary)]:
-        path = ROOT / name
+        path = OUT / name
         temp = path.with_suffix(".tmp")
         with temp.open("w", newline="", encoding="utf-8") as file:
             writer = csv.writer(file)

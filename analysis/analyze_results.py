@@ -1,9 +1,10 @@
-"""Summarize paired outcomes. Place beside run.py and run with Python 3."""
+"""Summarize paired outcomes"""
+
 import csv
 from collections import defaultdict
 from pathlib import Path
 
-RESULTS = Path(__file__).resolve().parent / "results"
+RESULTS = Path(__file__).resolve().parent.parent / "results"
 COST = 0.10
 
 
@@ -44,5 +45,5 @@ def summarize(filename):
 
 
 if __name__ == "__main__":
-    for filename in ("main_results.csv", "followup190_results.csv"):
+    for filename in ("original60/main_results.csv", "followup190/followup190_results.csv"):
         summarize(filename)

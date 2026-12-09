@@ -3,3 +3,4 @@ __MACOSX/
 __pycache__/
 *.pyc
 runs/
+*.sqlite3
